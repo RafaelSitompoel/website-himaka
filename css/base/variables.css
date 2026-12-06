@@ -1,0 +1,9 @@
+/* ==========================================================
+   variables.css
+   Warna dan ukuran utama. Ubah warna website di sini saja.
+   ========================================================== */
+:root{--navy:#0a1f44;--navy2:#16377a;--accent:#4f8cff;--accent2:#2f6bff;--bg:#f4f7fd;--card:#fff;--text:#0f1b33;--muted:#5a6784;--line:#e1e8f5;--nav-bg:#0a1f44;--glass:rgba(10,31,68,.78);--shadow:0 12px 32px -14px rgba(10,31,68,.28);--h2:#16377a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--card-glass:rgba(255,255,255,.7);--glass-line:rgba(255,255,255,.78);--glass-shine:rgba(255,255,255,.58)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050f26;--card:#0b1c44;--text:#e8eefc;--muted:#a3b2d4;--line:#1a3573;--nav-bg:#081a3d;--glass:rgba(5,15,38,.72);--shadow:0 12px 32px -14px #000c;--h2:#9cc0ff;--card-glass:rgba(11,28,68,.74);--glass-line:rgba(156,192,255,.24);--glass-shine:rgba(255,255,255,.12)}}
+:root[data-theme="dark"]{--bg:#050f26;--card:#0b1c44;--text:#e8eefc;--muted:#a3b2d4;--line:#1a3573;--nav-bg:#081a3d;--glass:rgba(5,15,38,.72);--shadow:0 12px 32px -14px #000c;--h2:#9cc0ff;--card-glass:rgba(11,28,68,.74);--glass-line:rgba(156,192,255,.24);--glass-shine:rgba(255,255,255,.12)}

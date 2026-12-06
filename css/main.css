@@ -1,0 +1,19 @@
+/* main.css - Pintu masuk CSS. Semua file digabung di sini. Urutan penting. */
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+@import url("base/utilities.css");
+@import url("layout/header.css");
+@import url("layout/container.css");
+@import url("layout/grid.css");
+@import url("layout/footer.css");
+@import url("components/buttons.css");
+@import url("components/cards.css");
+@import url("components/announcement.css");
+@import url("components/timeline.css");
+@import url("components/gallery.css");
+@import url("components/forms.css");
+@import url("components/accordion.css");
+@import url("pages/home.css");
+@import url("pages/struktur.css");
+@import url("pages/admin.css");

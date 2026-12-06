@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Aspiration | HIMAKA</title>
+<meta name="description" content="Aspiration - HIMAKA, Himpunan Mahasiswa Informatika Universitas HKBP Nommensen Medan.">
+<link rel="icon" type="image/png" href="../assets/images/himaka.png">
+<!-- Opsional setelah di-hosting: aktifkan Content-Security-Policy (lihat README) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="aspirasi" data-root="../">
+<div id="site-header"></div>
+
+<main>
+  <h2>Aspiration</h2>
+  <div class="card">
+   <p class="muted">Sampaikan saran, kritik, atau ide Anda.</p>
+   <form id="f" autocomplete="off" novalidate>
+    <label for="nm">Nama (opsional)</label>
+    <input id="nm" name="nama" type="text" maxlength="60" autocomplete="name">
+    <label for="ct">Kategori</label>
+    <select id="ct" name="kategori"><option>Akademik</option><option>Fasilitas</option><option>Kegiatan</option><option>Lainnya</option></select>
+    <label for="em">Email</label>
+    <input id="em" name="email" type="email" maxlength="100" inputmode="email" autocomplete="email" required>
+    <label for="tx">Aspirasi Anda</label>
+    <textarea id="tx" name="aspirasi" rows="5" maxlength="1000" required></textarea>
+    <div class="hp" aria-hidden="true"><label for="web">Jangan diisi</label><input id="web" name="website" type="text" tabindex="-1"></div>
+    <p><button class="btn" id="send" type="submit">Kirim Aspirasi</button></p>
+    <div id="msg" role="status"></div>
+   </form>
+  </div>
+ 
+</main>
+
+<div id="site-footer"></div>
+<script type="module" src="../js/main.js"></script>
+<script type="module" src="../js/pages/aspirasi.js"></script>
+</body>
+</html>

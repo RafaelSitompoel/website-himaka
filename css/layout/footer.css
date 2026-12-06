@@ -1,0 +1,12 @@
+/* ==========================================================
+   footer.css
+   Footer di bagian bawah.
+   ========================================================== */
+footer{position:relative;background:linear-gradient(180deg,var(--nav-bg),#050f26);color:#cfdcff;margin-top:1rem;font-size:.92rem;border-top:1px solid #ffffff1f}
+footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.fgrid{max-width:1120px;margin:auto;padding:2.6rem 1.1rem 1.2rem;display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+footer h4{margin:0 0 .7rem;color:#fff;font-size:1rem}
+footer a{display:block;text-decoration:none;padding:.18rem 0;transition:color .2s,transform .2s}
+footer a:hover{color:#fff;transform:translateX(3px)}
+footer p{margin:.2rem 0 .8rem}
+.fbot{border-top:1px solid #ffffff1f;text-align:center;padding:1.1rem;font-size:.85rem;color:#9fb3e0}

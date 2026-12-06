@@ -1,0 +1,8 @@
+/* ==========================================================
+   timeline.css
+   Garis waktu halaman Sejarah.
+   ========================================================== */
+.tl{border-left:3px solid var(--line);padding-left:1.4rem;margin:0}
+.tl div{margin-bottom:1.3rem;position:relative}
+.tl div::before{content:"";position:absolute;left:calc(-1.4rem - 8.5px);top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #4f8cff33}
+.tl b{color:var(--accent2)}

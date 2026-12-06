@@ -1,0 +1,13 @@
+/* ==========================================================
+   utilities.css
+   Kelas kecil serbaguna: teks redup, jarak, tautan kembali, pesan.
+   ========================================================== */
+.muted{color:var(--muted)}
+.back{display:inline-block;margin-bottom:1rem;color:var(--h2);text-decoration:none;font-weight:700}
+/* ---- Utilitas jarak ---- */
+.mt-md{margin-top:1rem}
+.mt-lg{margin-top:1.2rem}
+.fh-gap{margin-top:1rem}
+.tanpa-margin{margin:0}
+.notice{margin:1rem;padding:1rem;border-radius:12px;background:#fff3cd;color:#5c4300;font-weight:600}
+[hidden]{display:none!important}

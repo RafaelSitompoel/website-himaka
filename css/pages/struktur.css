@@ -1,0 +1,13 @@
+/* ==========================================================
+   struktur.css
+   Khusus halaman Pimpinan & Dosen.
+   ========================================================== */
+.lead{display:flex;flex-direction:column;align-items:center;gap:1.8rem;margin:0 0 2rem}
+.lead .person{width:min(100%,340px);position:relative}
+.lead .person+.person::before{content:"";position:absolute;left:50%;top:-1.8rem;height:1.8rem;width:2px;background:var(--accent)}
+.sec{margin:0 0 1rem;color:var(--h2)}
+.mini{padding:1rem}.mini .av{width:64px;height:64px}.mini .av svg{width:30px;height:30px}.mini h3{font-size:1rem}
+/* Foto orang (pengurus, dekan, kaprodi, dosen) */
+.av img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:50%;display:block}
+.av.ada-foto{width:120px;height:120px;background:var(--card)}
+.mini .av.ada-foto{width:84px;height:84px}

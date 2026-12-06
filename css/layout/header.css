@@ -1,0 +1,22 @@
+/* ==========================================================
+   header.css
+   Navbar di bagian atas (logo, menu, dropdown, tombol hamburger).
+   ========================================================== */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--glass);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);color:#fff;border-bottom:1px solid #ffffff1f}
+.bar{max-width:1120px;margin:auto;padding:.65rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-weight:800;letter-spacing:.4px;text-decoration:none;display:flex;align-items:center;gap:.65rem;font-size:1.1rem}
+.bt{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.bt small{font-size:.64rem;font-weight:500;font-style:italic;letter-spacing:.2px;color:#bcd2ff}
+@media (max-width:480px){.bt small{font-size:.56rem}}
+.logo{width:44px;height:44px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;flex:none;box-shadow:0 0 0 3px #4f8cff55}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;align-items:center}
+nav a,nav button.dd{white-space:nowrap;color:#dbe6ff;text-decoration:none;background:none;border:0;font:inherit;font-weight:600;font-size:.95rem;padding:.5rem .95rem;border-radius:999px;cursor:pointer;display:block;transition:background .2s,color .2s}
+nav a:hover,nav button.dd:hover{background:#ffffff1f;color:#fff}
+nav a.on{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 6px 18px -6px #2f6bffcc}
+.has{position:relative}
+.sub{display:none;position:absolute;left:0;top:calc(100% + 8px);min-width:240px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #ffffff26;border-radius:16px;padding:.4rem;flex-direction:column;box-shadow:0 20px 40px -12px #000a}
+.has.open .sub{display:flex}
+.burger{display:none;background:#ffffff14;border:1px solid #ffffff44;color:#fff;border-radius:12px;padding:.4rem .75rem;font-size:1.1rem;cursor:pointer}
+@media (max-width:940px){.burger{display:block}nav{display:none;width:100%}nav.show{display:block;padding-bottom:.5rem}.bar{flex-wrap:wrap}
+nav ul{flex-direction:column;align-items:stretch}.sub{position:static;border:0;box-shadow:none;background:none;padding-left:.8rem}}

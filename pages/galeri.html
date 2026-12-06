@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Galeri | HIMAKA</title>
+<meta name="description" content="Galeri - HIMAKA, Himpunan Mahasiswa Informatika Universitas HKBP Nommensen Medan.">
+<link rel="icon" type="image/png" href="../assets/images/himaka.png">
+<!-- Opsional setelah di-hosting: aktifkan Content-Security-Policy (lihat README) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="galeri" data-root="../">
+<div id="site-header"></div>
+
+<main>
+  <h2>Galeri</h2>
+  <p class="muted">Klik album untuk melihat foto dan deskripsinya.</p>
+  <div class="grid g3" id="gal"></div>
+
+  <dialog id="dlg" class="viewer" aria-labelledby="dJudul">
+    <div class="v-in">
+      <div class="v-head">
+        <h3 id="dJudul" class="tanpa-margin"></h3>
+        <button class="adm-btn" id="dTutup" type="button" aria-label="Tutup">✕ Tutup</button>
+      </div>
+      <div class="adm-tabs" id="dTab" role="tablist" hidden></div>
+      <div class="v-body">
+        <div class="v-foto" id="dFoto"></div>
+        <div class="v-teks" id="dTeks"></div>
+      </div>
+    </div>
+  </dialog>
+ 
+</main>
+
+<div id="site-footer"></div>
+<script type="module" src="../js/main.js"></script>
+<script type="module" src="../js/pages/galeri.js"></script>
+</body>
+</html>

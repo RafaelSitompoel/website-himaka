@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Login Pengurus | HIMAKA</title>
+<link rel="icon" type="image/png" href="../assets/images/himaka.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="masukmin" data-root="../">
+<div id="site-header"></div>
+
+<main>
+  <div class="card login-box">
+    <div class="login-ikon" aria-hidden="true">🔒</div>
+    <h2 class="tanpa-margin">Login Pengurus</h2>
+    <p class="muted">Halaman khusus admin dan pengurus HIMAKA. Pengunjung umum tidak perlu login untuk melihat website.</p>
+    <form id="fl" autocomplete="on" novalidate>
+      <label for="usr">Nama pengguna</label>
+      <input id="usr" name="username" type="text" autocomplete="username" maxlength="40" required>
+      <label for="pwd">Kata sandi</label>
+      <input id="pwd" name="password" type="password" autocomplete="current-password" maxlength="100" required>
+      <button class="btn login-btn" id="masuk" type="submit">Masuk</button>
+      <div id="msg" role="alert"></div>
+    </form>
+    <div class="register-box">
+      <p class="muted">Belum punya akun pengurus? <a href="register.html">Daftar di sini</a></p>
+    </div>
+    <a class="back mt-md" href="../index.html">← Kembali ke Home</a>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script type="module" src="../js/main.js"></script>
+<script type="module" src="../js/pages/login.js"></script>
+</body>
+</html>

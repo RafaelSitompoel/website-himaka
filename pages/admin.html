@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Dashboard Pengurus | HIMAKA</title>
+<link rel="icon" type="image/png" href="../assets/images/himaka.png">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-sans-3@5.3.1/index.css" integrity="sha384-Y985HdWhYRMh47MSMCK0+aY7KdzM4k/oioAZyUkmLZN+8uG+B5GueNjw10hBh2xL" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.17.1/styles/overlayscrollbars.min.css" integrity="sha384-UGqZwl/4b40dZeC0lTTTB1Zs06BN+gKQtPRGxWPBMC5ieGIqU0KFbHSvwG7xLmYe" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@4.10.4/dist/css/adminlte.min.css" integrity="sha384-GNBW60Mjj7Szzn0/FIU5Fi1kKIuNXpoErXy4HWAQhFuRLtOYS5qgTuMrbwAxXv8b" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-page="admin" data-root="../">
+<div class="app-wrapper">
+  <nav class="app-header navbar navbar-expand bg-body">
+    <div class="container-fluid">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button" aria-label="Buka atau tutup menu">
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="nav-item d-none d-md-block">
+          <span class="navbar-text fw-semibold">Dashboard HIMAKA</span>
+        </li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <span class="badge text-bg-secondary d-none d-lg-inline" id="roleBadge"></span>
+        <span class="navbar-text d-none d-lg-inline" id="salam"></span>
+        <a class="btn btn-outline-primary btn-sm" href="../index.html"><i class="bi bi-globe2 me-1" aria-hidden="true"></i>Lihat website</a>
+        <button class="btn btn-danger btn-sm" id="keluar" type="button"><i class="bi bi-box-arrow-right me-1" aria-hidden="true"></i>Keluar</button>
+      </div>
+    </div>
+  </nav>
+
+  <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
+    <div class="sidebar-brand">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/images/himaka.png" alt="" class="brand-image opacity-75 shadow">
+        <span class="brand-text fw-light">HIMAKA Pengurus</span>
+      </a>
+    </div>
+    <div class="sidebar-wrapper">
+      <nav class="mt-2" aria-label="Navigasi dashboard">
+        <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" data-accordion="false">
+          <li class="nav-item">
+            <a href="#overview" class="nav-link active">
+              <i class="nav-icon bi bi-speedometer2" aria-hidden="true"></i>
+              <p>Ringkasan</p>
+            </a>
+          </li>
+          <li class="nav-header">KELOLA KONTEN</li>
+        </ul>
+        <ul class="nav sidebar-menu flex-column" id="sidebarTabs" aria-label="Kelola konten"></ul>
+        <ul class="nav sidebar-menu flex-column mt-2">
+          <li class="nav-item">
+            <a href="#akun" class="nav-link">
+              <i class="nav-icon bi bi-person-gear" aria-hidden="true"></i>
+              <p>Profil &amp; Akun</p>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="app-main">
+    <div class="app-content-header">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-sm-6">
+            <h3 class="mb-0">Dashboard Pengurus</h3>
+          </div>
+          <div class="col-sm-6">
+            <ol class="breadcrumb float-sm-end mb-0">
+              <li class="breadcrumb-item"><a href="../index.html">Beranda</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-content" id="app" hidden>
+      <div class="container-fluid">
+        <section class="row" id="overview" aria-label="Ringkasan konten">
+          <div class="col-lg-3 col-6">
+            <div class="small-box text-bg-primary">
+              <div class="inner"><h3 id="statPengumuman">0</h3><p>Pengumuman</p></div>
+              <i class="small-box-icon bi bi-megaphone" aria-hidden="true"></i>
+              <a href="#tabs" class="small-box-footer" data-admin-tab="pengumuman">Kelola <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="small-box text-bg-success">
+              <div class="inner"><h3 id="statKegiatan">0</h3><p>Kegiatan</p></div>
+              <i class="small-box-icon bi bi-calendar-event" aria-hidden="true"></i>
+              <a href="#tabs" class="small-box-footer" data-admin-tab="kegiatan">Kelola <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="small-box text-bg-warning">
+              <div class="inner"><h3 id="statPengurus">0</h3><p>Pengurus</p></div>
+              <i class="small-box-icon bi bi-people" aria-hidden="true"></i>
+              <a href="#tabs" class="small-box-footer" data-admin-tab="pengurus">Kelola <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="small-box text-bg-info">
+              <div class="inner"><h3 id="statDosen">0</h3><p>Pimpinan &amp; Dosen</p></div>
+              <i class="small-box-icon bi bi-mortarboard" aria-hidden="true"></i>
+              <a href="#tabs" class="small-box-footer" data-admin-tab="dosen">Kelola <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </section>
+
+        <div class="alert alert-info adm-info" role="note">
+          <i class="bi bi-info-circle-fill me-2" aria-hidden="true"></i>
+          <div><b>Cara kerja:</b> ubah isi di bawah, lalu klik <b>Unduh file data</b>. Ganti file di folder <code>js/data/</code>, lalu unggah ulang ke hosting. Perubahan terlihat setelah file diunggah. Draf tersimpan di browser ini.</div>
+        </div>
+        <div class="alert alert-warning adm-role-warning" role="note">
+          Role hanya mengubah tampilan dan tombol di browser. Website ini tidak memiliki backend, jadi role bukan pengamanan akses.
+        </div>
+
+        <ul class="nav nav-tabs adm-tabs" id="tabs" role="tablist" aria-label="Pilih jenis konten"></ul>
+        <section class="card adm-panel" id="panel" aria-live="polite"></section>
+
+        <section class="card adm-panel" aria-labelledby="chartTitle">
+          <div class="card-header"><h3 class="card-title" id="chartTitle">Grafik statistik konten</h3></div>
+          <div class="card-body adm-chart" id="chartBars" role="group" aria-labelledby="chartTitle"></div>
+        </section>
+
+        <section class="card adm-panel" id="akun">
+          <div class="card-header">
+            <h3 class="card-title">Kelola Akun Pengurus</h3>
+          </div>
+          <div class="card-body">
+            <div class="mb-4 pb-4 border-bottom">
+              <h4>Profil saya</h4>
+              <p class="text-body-secondary">Nama dan foto profil hanya tersimpan di browser ini.</p>
+              <p>Role tampilan: <strong id="profileRole"></strong></p>
+              <form id="profileForm" novalidate>
+                <div class="adm-foto">
+                  <div class="adm-foto-av" id="profileAvatar" role="img" aria-label="Foto profil">👤</div>
+                  <div class="adm-foto-kanan">
+                    <label class="form-label" for="profileName">Nama tampilan</label>
+                    <input class="form-control" id="profileName" name="name" maxlength="60" autocomplete="name" required>
+                    <label class="form-label" for="profilePhoto">Foto profil (JPG, PNG, atau WEBP)</label>
+                    <input class="form-control" id="profilePhoto" type="file" accept="image/jpeg,image/png,image/webp">
+                    <button class="btn btn-outline-secondary btn-sm" id="clearProfilePhoto" type="button">Hapus foto profil</button>
+                    <span class="adm-foto-info" id="profilePhotoInfo">Belum ada foto.</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary mt-3" type="submit">Simpan profil</button>
+                <div class="adm-msg" id="profileMsg" role="status"></div>
+              </form>
+            </div>
+
+            <div class="mb-4 pb-4 border-bottom">
+              <h4>Reset sandi akun yang sedang masuk</h4>
+              <p class="text-body-secondary">Akun aktif: <strong id="akunAktif"></strong>. Akun lokal diperbarui di browser ini. Untuk akun bawaan, kode baru perlu ditempel ke <code>js/data/admin.js</code> lalu diunggah ulang.</p>
+              <form id="resetSandiForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="resetSandiBaru">Kata sandi baru (12-100 karakter)</label>
+                    <input class="form-control" id="resetSandiBaru" name="new-password" type="password" maxlength="100" autocomplete="new-password" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="resetSandiKonfirmasi">Ulangi kata sandi baru</label>
+                    <input class="form-control" id="resetSandiKonfirmasi" name="confirm-password" type="password" maxlength="100" autocomplete="new-password" required>
+                  </div>
+                </div>
+                <button class="btn btn-primary mt-3" id="resetSandiSubmit" type="submit">Reset sandi</button>
+                <div id="resetSandiMsg" class="adm-msg" role="status"></div>
+                <textarea id="resetSandiKode" class="form-control adm-kode" rows="7" readonly hidden aria-label="Kode akun baru untuk ditempel ke admin.js"></textarea>
+              </form>
+            </div>
+            <div id="roleManager" class="mb-4 pb-4 border-bottom">
+              <h4>Role akun lokal</h4>
+              <p class="text-body-secondary">Admin mengelola akun; Pengelola Konten dapat mengubah konten; Hanya Lihat hanya dapat melihat dan mengekspor. Admin dapat mengatur role akun lokal pada browser ini. Role hanya mengatur tampilan, bukan keamanan.</p>
+              <div id="localRoleList" class="adm-role-list"></div>
+              <div id="roleManagerMsg" class="adm-msg" role="status"></div>
+            </div>
+            <div id="akunBawaanAdmin">
+              <p class="text-body-secondary">Kode dibuat untuk ditempel ke daftar <code>akun</code> di <code>js/data/admin.js</code>. Kata sandi aslinya tidak ikut tersimpan.</p>
+              <h4>Buat atau ubah akun bawaan</h4>
+              <form id="fa" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-3">
+                    <label class="form-label" for="au">Nama pengguna</label>
+                    <input class="form-control" id="au" name="username" type="text" maxlength="40" autocomplete="off">
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="an">Nama tampilan</label>
+                    <input class="form-control" id="an" name="displayName" type="text" maxlength="60" autocomplete="off">
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="ap">Kata sandi baru (minimal 12 karakter)</label>
+                    <input class="form-control" id="ap" name="password" type="password" maxlength="100" autocomplete="new-password">
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="arole">Role tampilan</label>
+                    <select class="form-select" id="arole" name="role">
+                      <option value="admin">Admin</option>
+                      <option value="editor" selected>Pengelola Konten</option>
+                      <option value="viewer">Hanya Lihat</option>
+                    </select>
+                  </div>
+                </div>
+                <button class="btn btn-primary mt-3" type="submit"><i class="bi bi-person-plus me-1" aria-hidden="true"></i>Buat kode akun</button>
+                <div id="amsg" class="adm-msg" role="status"></div>
+              </form>
+              <textarea id="ahasil" class="form-control adm-kode" rows="7" readonly hidden aria-label="Kode akun untuk ditempel ke admin.js"></textarea>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <strong>HIMAKA</strong><span class="ms-1">Dashboard Pengurus</span>
+    <div class="float-end d-none d-sm-inline">Universitas HKBP Nommensen Medan</div>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.17.1/browser/overlayscrollbars.browser.es6.min.js" integrity="sha384-QRYOeWru38lYyiMMADm1YcA+N3WdXV9HJD73Xx5JXIb7wWboTu1prXN3BTuH/gko" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@4.10.4/dist/js/adminlte.min.js" integrity="sha384-ky4R5IJyZE88cWx3sapvKF0JUhiVH+60KQ1lPRf0asgYV3iyneYnG2i3Fqmcso+p" crossorigin="anonymous"></script>
+<script type="module" src="../js/pages/admin.js"></script>
+</body>
+</html>

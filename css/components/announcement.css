@@ -1,0 +1,9 @@
+/* ==========================================================
+   announcement.css
+   Kartu pengumuman dan daftar kegiatan (lencana tanggal).
+   ========================================================== */
+.ann{display:flex;gap:1.1rem;margin-bottom:1rem;transition:transform .2s}
+.ann:hover{transform:translateX(4px)}
+.date{flex:none;width:70px;text-align:center;background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;border-radius:16px;padding:.5rem 0;font-size:.8rem;align-self:flex-start}
+.date b{display:block;font-size:1.5rem;line-height:1.1}
+.ann h3.tanpa-margin{margin:0 0 .3rem}

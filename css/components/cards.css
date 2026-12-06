@@ -1,0 +1,13 @@
+/* ==========================================================
+   cards.css
+   Kartu umum, kartu pintasan, kartu orang (pengurus, dosen).
+   ========================================================== */
+.card{background:linear-gradient(135deg,var(--glass-shine),transparent 52%),var(--card-glass);border:1px solid var(--glass-line);border-radius:20px;padding:1.4rem;box-shadow:var(--shadow),inset 0 1px 0 var(--glass-shine);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.go{text-decoration:none;display:block;transition:transform .25s,border-color .25s,box-shadow .25s}
+.go:hover,.person:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 20px 40px -16px #2f6bff88}
+.go h3{margin:0 0 .35rem;color:var(--accent2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .go h3{color:#8db6ff}}
+:root[data-theme="dark"] .go h3{color:#8db6ff}
+.person{text-align:center;transition:transform .25s,border-color .25s,box-shadow .25s}
+.av{width:92px;height:92px;margin:0 auto .8rem;border-radius:50%;background:linear-gradient(135deg,var(--navy2),var(--accent));display:grid;place-items:center;box-shadow:0 0 0 5px #4f8cff2e}
+.role{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-radius:999px;font-size:.78rem;font-weight:700;padding:.2rem .85rem;margin-bottom:.5rem}

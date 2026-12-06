@@ -1,0 +1,4 @@
+Taruh foto di folder ini (JPG, PNG, atau WEBP; sebaiknya persegi, maks 300 KB).
+Lalu tulis lokasinya di js/data/pengurus.js atau js/data/dosen.js, contoh:
+  foto: "assets/images/foto/ketua.jpg"
+Cara yang lebih mudah: unggah foto lewat Dashboard (login), lalu unduh file datanya.
